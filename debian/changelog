@@ -5,6 +5,10 @@ strongswan (5.9.13-2deepin2) unstable; urgency=medium
     AKA-Synchronization-Failure if expected   Upstream:
     https://download.strongswan.org/security/CVE-2026-78126/strongswan-
     4.4.0-6.0.7_eap_aka_sync_fail.patch
+  * fix(cve): CVE-2026-78127 (unknown) - message: Avoid memory leak if
+    string buffer for message is too small   Upstream:
+    https://github.com/strongswan/strongswan/commit/4b7108ac0f84fbf40da2
+    b510eb6333afa2a54240
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 17 Jul 2026 12:29:12 +0800
 
