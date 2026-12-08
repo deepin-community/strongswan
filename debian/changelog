@@ -9,6 +9,10 @@ strongswan (5.9.13-2deepin2) unstable; urgency=medium
     string buffer for message is too small   Upstream:
     https://github.com/strongswan/strongswan/commit/4b7108ac0f84fbf40da2
     b510eb6333afa2a54240
+  * fix(cve): CVE-2026-132816 (unknown) - ikev1: Make sure half-open
+    timeout also destroys SAs created from fragment   Upstream:
+    https://github.com/strongswan/strongswan/commit/4165f90fcee4dce721af
+    8e9c3790d2329d5bbea7
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 17 Jul 2026 12:29:12 +0800
 
