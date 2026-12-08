@@ -12,6 +12,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     timeout also destroys SAs created from fragment   Upstream:
     https://github.com/strongswan/strongswan/commit/4165f90fcee4dce721af
     8e9c3790d2329d5bbea7
+  * fix(cve): CVE-2026-132815 (unknown) - auth-cfg-wrapper: Enforce
+    limits when fetching certs via hash and URL   Upstream:
+    https://github.com/strongswan/strongswan/commit/fcd33d2bde838f2d0874
+    73a0863f6dee613a7768
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
