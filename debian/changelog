@@ -42,6 +42,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     (hash) when peer doesn't send AUTH payload   Upstream:
     https://github.com/strongswan/strongswan/commit/d4654ad352bc0f2b0613
     36abc899992e7ac85d37
+  * fix(cve): CVE-2026-132821 (unknown) - ikev1: Ignore unprotected
+    notifies unless they are errors during initiation   Upstream:
+    https://github.com/strongswan/strongswan/commit/67cc2be1609ce40fafe7
+    33ac72a47cc1c8c2508e
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
