@@ -30,6 +30,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     key parameters   Upstream:
     https://github.com/strongswan/strongswan/commit/523a8ce9f4356b27cb85
     01fdfda9dab181adf708.patch
+  * fix(cve): CVE-2026-132819 (unknown) - ha-message: Increase size
+    field for identity attributes   Upstream:
+    https://github.com/strongswan/strongswan/commit/2a9dc98702cbd4be8d4d
+    aa3b32324721e63d8ab9
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
