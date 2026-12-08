@@ -32,6 +32,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     OIDs   Upstream:
     https://github.com/strongswan/strongswan/commit/97c331fab72a607f94d9
     3edd7952a3a5e6dec976
+  * fix(cve): CVE-2026-132821 (unknown) - ikev1: Ignore unprotected
+    notifies unless they are errors during initiation   Upstream:
+    https://github.com/strongswan/strongswan/commit/67cc2be1609ce40fafe7
+    33ac72a47cc1c8c2508e
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
