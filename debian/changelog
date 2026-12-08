@@ -26,6 +26,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     the peer anymore by default   Upstream:
     https://github.com/strongswan/strongswan/commit/7ef481671466f5214513
     f40295775045f962cb4a
+  * fix(cve): CVE-2026-132818 (unknown) - Enforce limits for RSA public
+    key parameters   Upstream:
+    https://github.com/strongswan/strongswan/commit/523a8ce9f4356b27cb85
+    01fdfda9dab181adf708.patch
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 

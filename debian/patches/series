@@ -28,3 +28,4 @@ dont-load-kernel-libipsec-plugin-by-default.patch
 0028-ikev2-Properly-reject-CREATE_CHILD_SA-requests-on-un.patch
 CVE-2026-132815.patch
 CVE-2026-132812.patch
+CVE-2026-132818.patch
