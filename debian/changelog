@@ -38,6 +38,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     OIDs   Upstream:
     https://github.com/strongswan/strongswan/commit/97c331fab72a607f94d9
     3edd7952a3a5e6dec976
+  * fix(cve): CVE-2026-132811 (unknown) - ikev2: Avoid leaking password
+    (hash) when peer doesn't send AUTH payload   Upstream:
+    https://github.com/strongswan/strongswan/commit/d4654ad352bc0f2b0613
+    36abc899992e7ac85d37
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
