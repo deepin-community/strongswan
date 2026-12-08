@@ -34,6 +34,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     field for identity attributes   Upstream:
     https://github.com/strongswan/strongswan/commit/2a9dc98702cbd4be8d4d
     aa3b32324721e63d8ab9
+  * fix(cve): CVE-2026-132820 (unknown) - asn1: Reject prefixes of known
+    OIDs   Upstream:
+    https://github.com/strongswan/strongswan/commit/97c331fab72a607f94d9
+    3edd7952a3a5e6dec976
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
