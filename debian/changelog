@@ -8,6 +8,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     limit and check allocation when reading   Upstream:
     https://github.com/strongswan/strongswan/commit/f92a1f58b78fb108b113
     b1420db199b12e75dab5
+  * fix(cve): CVE-2026-132816 (unknown) - ikev1: Make sure half-open
+    timeout also destroys SAs created from fragment   Upstream:
+    https://github.com/strongswan/strongswan/commit/4165f90fcee4dce721af
+    8e9c3790d2329d5bbea7
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
