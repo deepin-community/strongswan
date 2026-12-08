@@ -22,6 +22,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     limits when fetching certs via hash and URL   Upstream:
     https://github.com/strongswan/strongswan/commit/fcd33d2bde838f2d0874
     73a0863f6dee613a7768
+  * fix(cve): CVE-2026-132812 (unknown) - ike: Don't accept CRLs sent by
+    the peer anymore by default   Upstream:
+    https://github.com/strongswan/strongswan/commit/7ef481671466f5214513
+    f40295775045f962cb4a
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
