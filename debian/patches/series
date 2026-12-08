@@ -29,5 +29,6 @@ dont-load-kernel-libipsec-plugin-by-default.patch
 CVE-2026-132812.patch
 CVE-2026-132815.patch
 CVE-2026-132816.patch
+CVE-2026-132818.patch
 CVE-2026-132811.patch
 CVE-2026-132813.patch
