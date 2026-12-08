@@ -24,6 +24,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     key parameters   Upstream:
     https://github.com/strongswan/strongswan/commit/523a8ce9f4356b27cb85
     01fdfda9dab181adf708.patch
+  * fix(cve): CVE-2026-132819 (unknown) - ha-message: Increase size
+    field for identity attributes   Upstream:
+    https://github.com/strongswan/strongswan/commit/2a9dc98702cbd4be8d4d
+    aa3b32324721e63d8ab9
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
