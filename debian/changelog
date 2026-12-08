@@ -18,6 +18,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     (CVE-2026-78134)
   * d/patches: properly reject CREATE_CHILD_SA requests on unestablished
     IKE_SA (CVE-2026-78135)
+  * fix(cve): CVE-2026-132815 (unknown) - auth-cfg-wrapper: Enforce
+    limits when fetching certs via hash and URL   Upstream:
+    https://github.com/strongswan/strongswan/commit/fcd33d2bde838f2d0874
+    73a0863f6dee613a7768
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
