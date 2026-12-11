@@ -4,6 +4,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     (hash) when peer doesn't send AUTH payload   Upstream:
     https://github.com/strongswan/strongswan/commit/d4654ad352bc0f2b0613
     36abc899992e7ac85d37.patch
+  * fix(cve): CVE-2026-132813 (unknown) - pt-tls: Enforce message length
+    limit and check allocation when reading   Upstream:
+    https://github.com/strongswan/strongswan/commit/f92a1f58b78fb108b113
+    b1420db199b12e75dab5
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
