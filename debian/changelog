@@ -22,6 +22,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     requests on unestablished IKE_SAs   Upstream:
     https://github.com/strongswan/strongswan/commit/084e1cdab8cc4cd4bad2
     486417ce4baf15e35643
+  * fix(cve): CVE-2026-132813 (unknown) - pt-tls: Enforce message length
+    limit and check allocation when reading   Upstream:
+    https://github.com/strongswan/strongswan/commit/f92a1f58b78fb108b113
+    b1420db199b12e75dab5
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
