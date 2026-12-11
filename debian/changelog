@@ -36,6 +36,10 @@ strongswan (6.0.1-6+deb13u7deepin1) unstable; urgency=medium
     notifies unless they are errors during initiation   Upstream:
     https://github.com/strongswan/strongswan/commit/67cc2be1609ce40fafe7
     33ac72a47cc1c8c2508e
+  * fix(cve): CVE-2026-132817 (unknown) - ikev2: Reject INFORMATIONAL
+    requests on unestablished IKE_SAs   Upstream:
+    https://github.com/strongswan/strongswan/commit/084e1cdab8cc4cd4bad2
+    486417ce4baf15e35643
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:32:32 +0800
 
