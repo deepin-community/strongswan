@@ -18,6 +18,10 @@ strongswan (6.0.1-6+deb13u7) trixie-security; urgency=medium
     (CVE-2026-78134)
   * d/patches: properly reject CREATE_CHILD_SA requests on unestablished
     IKE_SA (CVE-2026-78135)
+  * fix(cve): CVE-2026-132817 (unknown) - ikev2: Reject INFORMATIONAL
+    requests on unestablished IKE_SAs   Upstream:
+    https://github.com/strongswan/strongswan/commit/084e1cdab8cc4cd4bad2
+    486417ce4baf15e35643
 
  -- Yves-Alexis Perez <corsac@debian.org>  Tue, 01 Sep 2026 13:29:28 +0200
 
